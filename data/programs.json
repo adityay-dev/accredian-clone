@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "AI Product Management",
+    "description": "Learn how to shape AI products from problem discovery to launch using real world frameworks.",
+    "duration": "8 weeks",
+    "level": "Intermediate",
+    "image": "/images/program-ai-product.svg"
+  },
+  {
+    "id": 2,
+    "title": "Data Science for Business",
+    "description": "Turn raw data into decisions with powerful analytics, storytelling, and experimentation skills.",
+    "duration": "10 weeks",
+    "level": "Beginner",
+    "image": "/images/program-data-science.svg"
+  },
+  {
+    "id": 3,
+    "title": "Cloud Architecture",
+    "description": "Design secure, scalable cloud solutions that support modern enterprise applications.",
+    "duration": "12 weeks",
+    "level": "Advanced",
+    "image": "/images/program-cloud.svg"
+  },
+  {
+    "id": 4,
+    "title": "Cybersecurity Leadership",
+    "description": "Strengthen risk management and build resilient defenses across teams and systems.",
+    "duration": "6 weeks",
+    "level": "Intermediate",
+    "image": "/images/program-cybersecurity.svg"
+  },
+  {
+    "id": 5,
+    "title": "Digital Marketing Strategy",
+    "description": "Master audience growth, campaign design, and measurable brand impact in the digital era.",
+    "duration": "5 weeks",
+    "level": "Beginner",
+    "image": "/images/program-marketing.svg"
+  },
+  {
+    "id": 6,
+    "title": "UX Design Systems",
+    "description": "Create cohesive experiences with design thinking, systems, and prototyping best practices.",
+    "duration": "7 weeks",
+    "level": "Intermediate",
+    "image": "/images/program-ux.svg"
+  }
+]
